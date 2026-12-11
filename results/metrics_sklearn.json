@@ -1,0 +1,200 @@
+{
+  "most_frequent (baseline)": {
+    "cv_macro_f1": 0.0231,
+    "best_params": {},
+    "test": {
+      "accuracy": 0.1931,
+      "macro_f1": 0.0231,
+      "weighted_f1": 0.0625
+    },
+    "fit_seconds": 6.9
+  },
+  "tfidf + complement_nb": {
+    "cv_macro_f1": 0.7594,
+    "best_params": {
+      "clf__alpha": "0.1",
+      "tfidf__ngram_range": "(1, 2)"
+    },
+    "test": {
+      "accuracy": 0.804,
+      "macro_f1": 0.7812,
+      "weighted_f1": 0.808
+    },
+    "fit_seconds": 13.6
+  },
+  "tfidf + logistic_regression": {
+    "cv_macro_f1": 0.8513,
+    "best_params": {
+      "clf__C": "30",
+      "tfidf__ngram_range": "(1, 1)"
+    },
+    "test": {
+      "accuracy": 0.8444,
+      "macro_f1": 0.8388,
+      "weighted_f1": 0.8492
+    },
+    "fit_seconds": 60.0
+  },
+  "tfidf + linear_svm": {
+    "cv_macro_f1": 0.8541,
+    "best_params": {
+      "clf__C": "1.0",
+      "tfidf__ngram_range": "(1, 1)"
+    },
+    "test": {
+      "accuracy": 0.8588,
+      "macro_f1": 0.8568,
+      "weighted_f1": 0.8614
+    },
+    "fit_seconds": 14.8
+  },
+  "_top_terms": {
+    "Cardiovascular / Pulmonary": [
+      "pulmonary",
+      "chest",
+      "ventricular",
+      "coronary",
+      "artery",
+      "atrial",
+      "lobe",
+      "heart"
+    ],
+    "ENT - Otolaryngology": [
+      "ear",
+      "nasal",
+      "nasopharynx",
+      "tonsillitis",
+      "tonsil",
+      "eardrum",
+      "tonsils",
+      "maxillary"
+    ],
+    "Gastroenterology": [
+      "esophagus",
+      "gallbladder",
+      "abdominal",
+      "colonoscopy",
+      "stomach",
+      "cholecystitis",
+      "duct",
+      "appendicitis"
+    ],
+    "General Medicine": [
+      "negative",
+      "emergency",
+      "just",
+      "cultures",
+      "clear",
+      "nausea",
+      "tenderness",
+      "rhinitis"
+    ],
+    "Hematology - Oncology": [
+      "cell",
+      "biopsy",
+      "cancer",
+      "treatment",
+      "lymphoma",
+      "radiotherapy",
+      "mesothelioma",
+      "carcinoma"
+    ],
+    "Nephrology": [
+      "renal",
+      "kidney",
+      "stage",
+      "fistula",
+      "dialysis",
+      "hemodialysis",
+      "vein",
+      "stone"
+    ],
+    "Neurology": [
+      "brain",
+      "gait",
+      "hydrocephalus",
+      "mri",
+      "reflexes",
+      "temporal",
+      "frontal",
+      "cerebral"
+    ],
+    "Obstetrics / Gynecology": [
+      "uterus",
+      "vaginal",
+      "fetal",
+      "cervix",
+      "pregnancy",
+      "delivery",
+      "pelvic",
+      "ovarian"
+    ],
+    "Ophthalmology": [
+      "eye",
+      "lid",
+      "eyes",
+      "lens",
+      "chamber",
+      "intraocular",
+      "limbus",
+      "cataract"
+    ],
+    "Orthopedic": [
+      "fracture",
+      "tourniquet",
+      "joint",
+      "knee",
+      "tendon",
+      "trigger",
+      "bone",
+      "tear"
+    ],
+    "Pain Management": [
+      "needle",
+      "injection",
+      "injected",
+      "gauge",
+      "asked",
+      "epidural",
+      "prone",
+      "steroid"
+    ],
+    "Psychiatry / Psychology": [
+      "axis",
+      "disorder",
+      "suicidal",
+      "psychiatric",
+      "mental",
+      "ideation",
+      "depression",
+      "school"
+    ],
+    "Surgery": [
+      "local",
+      "pocket",
+      "necrotic",
+      "port",
+      "localization",
+      "strips",
+      "irrigated",
+      "epinephrine"
+    ],
+    "Urology": [
+      "prostate",
+      "bladder",
+      "penis",
+      "circumcision",
+      "urethra",
+      "scrotal",
+      "penile",
+      "inguinal"
+    ]
+  },
+  "_raw_labels_demo": {
+    "test_texts_also_in_train": 0.744,
+    "accuracy": 0.1922,
+    "macro_f1": 0.1925,
+    "weighted_f1": 0.1942
+  },
+  "_selected": "tfidf + linear_svm"
+}

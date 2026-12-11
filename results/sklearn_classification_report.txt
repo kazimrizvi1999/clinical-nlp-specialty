@@ -1,0 +1,20 @@
+                            precision    recall  f1-score   support
+
+Cardiovascular / Pulmonary      0.871     0.910     0.891        67
+      ENT - Otolaryngology      1.000     1.000     1.000        16
+          Gastroenterology      0.929     0.703     0.800        37
+          General Medicine      0.558     0.725     0.630        40
+     Hematology - Oncology      0.900     0.750     0.818        12
+                Nephrology      1.000     0.700     0.824        10
+                 Neurology      0.926     1.000     0.962        25
+   Obstetrics / Gynecology      1.000     0.821     0.902        28
+             Ophthalmology      1.000     0.933     0.966        15
+                Orthopedic      0.935     0.977     0.956        44
+           Pain Management      0.889     0.889     0.889         9
+   Psychiatry / Psychology      1.000     0.875     0.933         8
+                   Surgery      0.500     0.500     0.500        10
+                   Urology      0.893     0.962     0.926        26
+
+                  accuracy                          0.859       347
+                 macro avg      0.886     0.839     0.857       347
+              weighted avg      0.874     0.859     0.861       347

@@ -1,0 +1,348 @@
+note_id,label,pred
+0,Gastroenterology,Gastroenterology
+2,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+5,Hematology - Oncology,Hematology - Oncology
+7,Gastroenterology,Gastroenterology
+8,Ophthalmology,Ophthalmology
+9,Pain Management,Pain Management
+13,General Medicine,Gastroenterology
+21,Obstetrics / Gynecology,Obstetrics / Gynecology
+22,General Medicine,Cardiovascular / Pulmonary
+26,Orthopedic,Orthopedic
+31,Orthopedic,Orthopedic
+34,Gastroenterology,General Medicine
+39,Urology,Urology
+52,ENT - Otolaryngology,ENT - Otolaryngology
+60,Pain Management,Pain Management
+61,Psychiatry / Psychology,Psychiatry / Psychology
+64,Neurology,Neurology
+65,Neurology,Neurology
+66,Neurology,Neurology
+68,Neurology,Neurology
+87,Neurology,Neurology
+106,Neurology,Neurology
+107,Neurology,Neurology
+113,Neurology,Neurology
+119,Neurology,Neurology
+120,Pain Management,Pain Management
+121,Pain Management,Pain Management
+123,Cardiovascular / Pulmonary,General Medicine
+124,Obstetrics / Gynecology,Obstetrics / Gynecology
+128,Nephrology,General Medicine
+134,General Medicine,Neurology
+137,General Medicine,General Medicine
+142,General Medicine,General Medicine
+144,Orthopedic,Orthopedic
+153,Hematology - Oncology,Hematology - Oncology
+154,Hematology - Oncology,Hematology - Oncology
+160,General Medicine,General Medicine
+165,Gastroenterology,General Medicine
+171,Urology,Urology
+174,ENT - Otolaryngology,ENT - Otolaryngology
+181,Obstetrics / Gynecology,General Medicine
+182,Neurology,Neurology
+186,Orthopedic,Orthopedic
+193,Hematology - Oncology,Hematology - Oncology
+207,Hematology - Oncology,Hematology - Oncology
+211,Urology,Urology
+213,Orthopedic,General Medicine
+219,Neurology,Neurology
+220,Urology,Urology
+223,Obstetrics / Gynecology,General Medicine
+226,Ophthalmology,Ophthalmology
+229,General Medicine,Cardiovascular / Pulmonary
+233,General Medicine,General Medicine
+235,General Medicine,General Medicine
+243,General Medicine,General Medicine
+244,Orthopedic,Orthopedic
+245,Gastroenterology,General Medicine
+248,General Medicine,General Medicine
+249,ENT - Otolaryngology,ENT - Otolaryngology
+257,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+258,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+273,Psychiatry / Psychology,Psychiatry / Psychology
+274,Psychiatry / Psychology,Psychiatry / Psychology
+278,General Medicine,General Medicine
+286,General Medicine,General Medicine
+293,Neurology,Neurology
+296,Obstetrics / Gynecology,Obstetrics / Gynecology
+305,Ophthalmology,Ophthalmology
+311,Cardiovascular / Pulmonary,General Medicine
+312,Hematology - Oncology,Cardiovascular / Pulmonary
+322,Urology,Urology
+324,Hematology - Oncology,Hematology - Oncology
+325,Neurology,Neurology
+336,General Medicine,Neurology
+350,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+361,Neurology,Neurology
+365,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+366,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+367,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+370,Orthopedic,Orthopedic
+371,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+372,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+375,Obstetrics / Gynecology,Obstetrics / Gynecology
+377,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+379,Obstetrics / Gynecology,Obstetrics / Gynecology
+381,Gastroenterology,Gastroenterology
+388,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+390,Neurology,Neurology
+392,Obstetrics / Gynecology,Obstetrics / Gynecology
+395,Gastroenterology,Pain Management
+397,Orthopedic,Orthopedic
+401,Orthopedic,Orthopedic
+412,Orthopedic,Orthopedic
+414,General Medicine,General Medicine
+425,Orthopedic,Orthopedic
+427,Neurology,Neurology
+428,Orthopedic,Orthopedic
+431,Obstetrics / Gynecology,Obstetrics / Gynecology
+443,Hematology - Oncology,Hematology - Oncology
+452,Nephrology,General Medicine
+457,Psychiatry / Psychology,General Medicine
+458,Gastroenterology,General Medicine
+478,Cardiovascular / Pulmonary,Hematology - Oncology
+480,Urology,Urology
+489,General Medicine,General Medicine
+492,Urology,Urology
+493,Urology,Urology
+494,Urology,Urology
+505,Neurology,Neurology
+509,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+512,Gastroenterology,General Medicine
+519,Obstetrics / Gynecology,Obstetrics / Gynecology
+520,General Medicine,General Medicine
+535,General Medicine,Cardiovascular / Pulmonary
+536,General Medicine,Cardiovascular / Pulmonary
+542,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+543,ENT - Otolaryngology,ENT - Otolaryngology
+545,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+549,Neurology,Neurology
+552,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+557,Nephrology,General Medicine
+564,Gastroenterology,Gastroenterology
+565,Gastroenterology,General Medicine
+568,ENT - Otolaryngology,ENT - Otolaryngology
+586,Psychiatry / Psychology,Psychiatry / Psychology
+589,Psychiatry / Psychology,Psychiatry / Psychology
+592,Psychiatry / Psychology,Psychiatry / Psychology
+595,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+598,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+602,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+603,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+621,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+633,Orthopedic,Orthopedic
+636,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+642,Gastroenterology,Gastroenterology
+649,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+674,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+676,Urology,Urology
+680,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+688,Ophthalmology,Ophthalmology
+696,Urology,Urology
+700,Obstetrics / Gynecology,General Medicine
+707,Pain Management,Pain Management
+718,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+720,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+722,Nephrology,Nephrology
+724,Nephrology,Nephrology
+727,Obstetrics / Gynecology,Obstetrics / Gynecology
+729,ENT - Otolaryngology,ENT - Otolaryngology
+730,Surgery,Surgery
+733,ENT - Otolaryngology,ENT - Otolaryngology
+734,ENT - Otolaryngology,ENT - Otolaryngology
+744,Urology,Urology
+745,Gastroenterology,Gastroenterology
+748,Urology,Urology
+750,Ophthalmology,Ophthalmology
+752,Orthopedic,Orthopedic
+764,ENT - Otolaryngology,ENT - Otolaryngology
+765,Surgery,Orthopedic
+772,Obstetrics / Gynecology,Obstetrics / Gynecology
+776,Ophthalmology,Ophthalmology
+783,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+794,Urology,Urology
+795,ENT - Otolaryngology,ENT - Otolaryngology
+798,Obstetrics / Gynecology,Obstetrics / Gynecology
+811,ENT - Otolaryngology,ENT - Otolaryngology
+818,Obstetrics / Gynecology,Obstetrics / Gynecology
+827,Orthopedic,Orthopedic
+830,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+833,ENT - Otolaryngology,ENT - Otolaryngology
+841,Orthopedic,Orthopedic
+851,Hematology - Oncology,Hematology - Oncology
+854,Obstetrics / Gynecology,Obstetrics / Gynecology
+855,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+860,Obstetrics / Gynecology,Obstetrics / Gynecology
+862,Urology,Urology
+867,Orthopedic,Orthopedic
+879,Orthopedic,Orthopedic
+881,Orthopedic,Orthopedic
+889,Surgery,Surgery
+919,Obstetrics / Gynecology,Obstetrics / Gynecology
+927,Gastroenterology,Gastroenterology
+932,Orthopedic,Orthopedic
+934,Urology,Urology
+936,ENT - Otolaryngology,ENT - Otolaryngology
+938,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+939,Orthopedic,Orthopedic
+941,Gastroenterology,Gastroenterology
+945,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+946,Orthopedic,Orthopedic
+953,Surgery,Urology
+955,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+956,ENT - Otolaryngology,ENT - Otolaryngology
+957,Nephrology,Nephrology
+960,Gastroenterology,Gastroenterology
+966,Orthopedic,Orthopedic
+971,Ophthalmology,Ophthalmology
+974,Obstetrics / Gynecology,Obstetrics / Gynecology
+976,Gastroenterology,Gastroenterology
+977,Gastroenterology,Gastroenterology
+978,Gastroenterology,Gastroenterology
+983,Nephrology,Nephrology
+993,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+994,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+996,Orthopedic,Orthopedic
+1006,Orthopedic,Orthopedic
+1013,Orthopedic,Orthopedic
+1014,Orthopedic,Orthopedic
+1025,Gastroenterology,Gastroenterology
+1029,ENT - Otolaryngology,ENT - Otolaryngology
+1030,Orthopedic,Orthopedic
+1031,Orthopedic,Orthopedic
+1048,Orthopedic,Orthopedic
+1049,Urology,Urology
+1055,Urology,Urology
+1056,Obstetrics / Gynecology,Obstetrics / Gynecology
+1059,Gastroenterology,Gastroenterology
+1066,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1068,Hematology - Oncology,Surgery
+1071,Obstetrics / Gynecology,Obstetrics / Gynecology
+1074,Urology,Urology
+1077,Orthopedic,Orthopedic
+1080,Gastroenterology,Surgery
+1082,ENT - Otolaryngology,ENT - Otolaryngology
+1096,Orthopedic,Orthopedic
+1101,Orthopedic,Orthopedic
+1107,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1119,Orthopedic,Orthopedic
+1124,Surgery,Surgery
+1125,Gastroenterology,Gastroenterology
+1126,Surgery,Surgery
+1130,Pain Management,Cardiovascular / Pulmonary
+1138,Orthopedic,Orthopedic
+1141,Gastroenterology,Gastroenterology
+1143,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1150,Ophthalmology,Ophthalmology
+1152,Orthopedic,Orthopedic
+1175,Urology,Urology
+1176,Ophthalmology,Ophthalmology
+1177,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1184,Obstetrics / Gynecology,Obstetrics / Gynecology
+1198,Orthopedic,Orthopedic
+1201,Urology,Urology
+1202,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1219,Orthopedic,Orthopedic
+1227,Surgery,Orthopedic
+1231,Cardiovascular / Pulmonary,Surgery
+1234,Urology,Urology
+1241,Obstetrics / Gynecology,Obstetrics / Gynecology
+1251,Urology,Urology
+1256,Urology,Urology
+1259,Hematology - Oncology,Surgery
+1262,Surgery,Surgery
+1280,Surgery,Orthopedic
+1287,Ophthalmology,Ophthalmology
+1292,Orthopedic,Orthopedic
+1294,Ophthalmology,Ophthalmology
+1307,Gastroenterology,Gastroenterology
+1316,Gastroenterology,Gastroenterology
+1320,Hematology - Oncology,Hematology - Oncology
+1324,General Medicine,General Medicine
+1340,Ophthalmology,Ophthalmology
+1350,Gastroenterology,Gastroenterology
+1351,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1356,Gastroenterology,Gastroenterology
+1360,Cardiovascular / Pulmonary,Surgery
+1365,Pain Management,Pain Management
+1371,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1373,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1385,Gastroenterology,Gastroenterology
+1391,Gastroenterology,Gastroenterology
+1401,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1402,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1411,Pain Management,Pain Management
+1416,Orthopedic,Orthopedic
+1419,Gastroenterology,Gastroenterology
+1425,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1428,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1429,Pain Management,Pain Management
+1430,Surgery,Cardiovascular / Pulmonary
+1442,Gastroenterology,Gastroenterology
+1448,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1450,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1456,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1457,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1462,Gastroenterology,Gastroenterology
+1464,Urology,Urology
+1466,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1471,Obstetrics / Gynecology,Obstetrics / Gynecology
+1484,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1487,Orthopedic,Orthopedic
+1495,Nephrology,Nephrology
+1518,Gastroenterology,General Medicine
+1520,General Medicine,General Medicine
+1521,General Medicine,Urology
+1524,Neurology,Neurology
+1531,General Medicine,Cardiovascular / Pulmonary
+1537,General Medicine,General Medicine
+1538,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1539,Nephrology,Nephrology
+1544,General Medicine,Gastroenterology
+1564,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1565,Neurology,Neurology
+1567,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1568,Psychiatry / Psychology,Psychiatry / Psychology
+1572,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1575,Orthopedic,Orthopedic
+1578,Nephrology,Nephrology
+1581,General Medicine,Cardiovascular / Pulmonary
+1589,Neurology,Neurology
+1590,Neurology,Neurology
+1598,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1602,General Medicine,General Medicine
+1605,General Medicine,General Medicine
+1611,General Medicine,General Medicine
+1612,Ophthalmology,Ophthalmology
+1620,General Medicine,General Medicine
+1621,General Medicine,General Medicine
+1625,Gastroenterology,General Medicine
+1627,General Medicine,General Medicine
+1629,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1633,General Medicine,General Medicine
+1638,General Medicine,General Medicine
+1644,General Medicine,General Medicine
+1650,Urology,General Medicine
+1653,General Medicine,General Medicine
+1657,Cardiovascular / Pulmonary,General Medicine
+1660,General Medicine,General Medicine
+1665,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1667,General Medicine,General Medicine
+1669,Obstetrics / Gynecology,General Medicine
+1672,General Medicine,General Medicine
+1677,Obstetrics / Gynecology,General Medicine
+1680,Gastroenterology,General Medicine
+1681,Neurology,Neurology
+1683,Ophthalmology,Urology
+1684,Obstetrics / Gynecology,Obstetrics / Gynecology
+1687,Neurology,Neurology
+1700,Orthopedic,Orthopedic
+1702,Orthopedic,Orthopedic
+1713,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1714,Obstetrics / Gynecology,Obstetrics / Gynecology
+1724,General Medicine,General Medicine
+1725,Ophthalmology,Ophthalmology
+1726,Cardiovascular / Pulmonary,Cardiovascular / Pulmonary
+1727,Neurology,Neurology
+1733,Gastroenterology,Gastroenterology
