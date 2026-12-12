@@ -2,8 +2,8 @@
 
 Classify a free-text medical transcription into the specialty it belongs to
 (Cardiology, Orthopedics, Urology, ...). The project compares classical machine learning
-(TF-IDF + linear models in scikit-learn) with a zero-shot large language model (Claude)
-on the same held-out test set.
+(TF-IDF + linear models in scikit-learn) with a zero-shot large language model
+(Qwen2.5-3B running locally through Ollama) on the same held-out test notes.
 
 **Dataset:** [MTSamples](https://www.kaggle.com/datasets/tboyle10/medicaltranscriptions)
 (4,999 de-identified sample transcriptions, CC0 public domain).
@@ -16,12 +16,45 @@ on the same held-out test set.
 | TF-IDF + Complement Naive Bayes | 0.804 | 0.781 | 0.808 | |
 | TF-IDF + Logistic Regression | 0.844 | 0.839 | 0.849 | `class_weight="balanced"` |
 | **TF-IDF + Linear SVM** (selected) | **0.859** | **0.857** | **0.861** | best 5-fold CV macro-F1 (0.854) |
-| Claude Opus 5.5, zero-shot | _pending_ | _pending_ | _pending_ | no training data; run `src/llm_zero_shot.py` |
 
 The final model was **chosen on 5-fold cross-validation macro-F1 using only the training
 split**. The test set was scored once. All models in the table are shown for transparency.
 
 ![Confusion matrix](results/confusion_matrix_sklearn.png)
+
+## Classical ML vs. a zero-shot LLM (same 179 test notes)
+
+| Model | Training data | Accuracy | Macro-F1 | Weighted-F1 | Speed (laptop CPU) |
+|---|---|---|---|---|---|
+| **TF-IDF + Linear SVM** | 1,387 labeled notes | **0.849** | **0.839** | **0.850** | < 1 ms / note |
+| Qwen2.5-3B, zero-shot (Ollama, local) | none | 0.637 | 0.561 | 0.643 | ~47 s / note (median) |
+
+Running a 3B-parameter model on a laptop CPU (Intel i7-1355U, no GPU) took ~47 seconds per
+note, so the run was stopped after **179 of the 347 test notes**. Both models are scored on
+exactly those 179 notes. The subset covers all 14 specialties, and the SVM scores
+0.839 macro-F1 on it versus 0.857 on the full test set, so the subset is similar in difficulty to the full test set
+(see `results/comparison_qwen2-5-3b.json` for class counts). The subset isn't a random
+sample: notes were processed in the split file's order, which is alphabetical by note text.
+
+**Takeaways**
+
+- **The supervised SVM beats the zero-shot LLM by 28 macro-F1 points.** The SVM was right
+  and the LLM wrong on 50 notes, the reverse on only 12. With ~1,400 labeled examples,
+  a linear model trained on domain vocabulary beats a small general-purpose model that
+  has never seen these labels.
+- **The LLM's errors are mostly about defining the label boundaries, not reading the note.**
+  Its top confusions are OB/GYN → Gastroenterology (9, abdominal and pelvic procedures),
+  ENT → Ophthalmology (6, head and face), and Cardiovascular → Pain Management (6).
+  It gets 0 F1 on Surgery and Pain Management, the two classes defined by convention
+  rather than anatomy. The SVM learns those conventions from data. The LLM only has a one-line definition in the prompt.
+- **Zero-shot still has a place.** 64% accuracy across 14 classes with no labeled data,
+  and structured output (a JSON-schema `enum`) produced a valid label on 179/179 notes.
+  That's a useful starting point for labeling a new dataset or bootstrapping a classifier.
+- **Local inference keeps data on the machine**, which matters for clinical text (PHI),
+  but it's slow on a CPU. A larger hosted model (the script also supports Claude via
+  `--backend claude`) would likely close much of the gap at a per-token cost.
+
+![LLM confusion matrix](results/confusion_matrix_llm_qwen2-5-3b.png)
 
 ## The most important step: fixing the labels
 
@@ -69,29 +102,31 @@ the linear models and a stratified split and CV.
 
 The top weighted terms for every class are saved in `results/metrics_sklearn.json`.
 
-## Classical ML vs. LLM
+## Trade-offs beyond accuracy
 
-| | TF-IDF + Linear SVM | Claude zero-shot |
-|---|---|---|
-| Labeled training data needed | yes (1,387 notes) | none |
-| Inference cost | ~free, milliseconds on a CPU | per-token API cost |
-| Interpretability | per-term weights | free-text reasoning, not inspectable here |
-| Data leaves your machine | no | yes. A real deployment with PHI would need a BAA-covered setup |
-| Adapting to a new label set | retrain | edit the prompt |
+| | TF-IDF + Linear SVM | Local LLM (Ollama) | Hosted LLM (Claude API) |
+|---|---|---|---|
+| Labeled training data needed | yes | none | none |
+| Inference cost | ~free, milliseconds | free, but ~47 s/note on CPU | per-token API cost |
+| Interpretability | per-term weights | none here | none here |
+| Data leaves the machine | no | no | yes. PHI would need a BAA-covered setup |
+| Adapting to a new label set | relabel and retrain | edit the prompt | edit the prompt |
 
-The LLM script restricts output to the 14 allowed labels with a JSON-schema `enum`
+`src/llm_zero_shot.py` restricts output to the 14 allowed labels with a JSON-schema `enum`
 (structured outputs), so every answer is a valid class. It gives the model the same
 label definitions used to build the dataset (e.g. "Surgery means general surgery only"),
-caches predictions to `results/predictions_llm.jsonl`, and reports token usage and
-estimated cost.
+sets Ollama's context window to 8,192 tokens so long notes aren't silently truncated,
+and caches each prediction to JSONL so a long run can be stopped and resumed.
 
 ## Project structure
 
 ```
 src/data.py            load, de-duplicate, resolve labels, stratified split
 src/train_sklearn.py   TF-IDF + NB / LogReg / SVM with GridSearchCV, evaluation, plots
-src/llm_zero_shot.py   Claude zero-shot classifier on the same test split
-results/               metrics JSON, classification reports, confusion matrix, predictions
+src/llm_zero_shot.py   zero-shot LLM classifier (local Ollama or Claude API), resumable
+src/watch_llm.py       live view of a running LLM job: prediction vs. truth, running accuracy
+src/compare.py         SVM vs. LLM on the same notes, LLM confusion matrix
+results/               metrics JSON, classification reports, confusion matrices, predictions
 ```
 
 ## Reproduce
@@ -103,10 +138,15 @@ uv sync
 uv run python src/data.py            # downloads MTSamples, builds the split
 uv run python src/train_sklearn.py   # classical models (~1 min on a laptop)
 
-# LLM comparison: needs Anthropic API access
-cp .env.example .env                 # then add your ANTHROPIC_API_KEY
-uv run python src/llm_zero_shot.py --limit 20   # smoke test
-uv run python src/llm_zero_shot.py              # full test set
+# Local LLM comparison: needs Ollama (https://ollama.com)
+ollama pull qwen2.5:3b
+uv run python src/llm_zero_shot.py --model qwen2.5:3b --limit 20   # smoke test
+uv run python src/llm_zero_shot.py --model qwen2.5:3b              # full test set (slow on CPU)
+uv run python src/watch_llm.py qwen2.5:3b                          # watch it live, in another terminal
+uv run python src/compare.py qwen2.5:3b                            # head-to-head on completed notes
+
+# Optional: Claude instead (needs ANTHROPIC_API_KEY in .env, see .env.example)
+uv run python src/llm_zero_shot.py --backend claude --model claude-opus-5-5
 ```
 
 ## Limitations
@@ -114,7 +154,10 @@ uv run python src/llm_zero_shot.py              # full test set
 - MTSamples are sample transcriptions written for training transcriptionists, not real
   EHR notes. Real clinical text is messier (abbreviations, templates, copy-forward).
 - The test set is small (347 notes, as few as 8 per class), so per-class F1 for rare
-  specialties has wide uncertainty.
+  specialties has wide uncertainty. The LLM comparison covers 179 of those notes, with
+  only 2 Surgery notes, so its per-class numbers are rougher still.
+- Only one small open model was tested, with one prompt. A larger model, a GPU, or a
+  few-shot prompt with labeled examples would likely score higher.
 - The label resolution rules are my own judgment calls. A different mapping would change
   the numbers. Notes with two legitimate specialties were dropped rather than modeled
   as multi-label.
@@ -122,4 +165,5 @@ uv run python src/llm_zero_shot.py              # full test set
 ## Tech
 
 Python, pandas, scikit-learn (TfidfVectorizer, LinearSVC, LogisticRegression, ComplementNB,
-GridSearchCV, StratifiedKFold), matplotlib, Anthropic Python SDK.
+GridSearchCV, StratifiedKFold), matplotlib, Ollama (Qwen2.5-3B, structured outputs),
+Anthropic Python SDK.

@@ -1,0 +1,56 @@
+{
+  "llm_model": "qwen2.5:3b",
+  "n_subset": 179,
+  "n_full_test": 347,
+  "classes_in_subset": 14,
+  "svm_full_test": {
+    "accuracy": 0.8588,
+    "macro_f1": 0.8568,
+    "weighted_f1": 0.8614
+  },
+  "svm_subset": {
+    "accuracy": 0.8492,
+    "macro_f1": 0.839,
+    "weighted_f1": 0.8504
+  },
+  "llm_subset": {
+    "accuracy": 0.6369,
+    "macro_f1": 0.5608,
+    "weighted_f1": 0.6431
+  },
+  "llm_invalid": 0,
+  "llm_mean_input_tokens": 992,
+  "llm_seconds_per_note_median": 46.7,
+  "subset_class_counts": {
+    "Cardiovascular / Pulmonary": 32,
+    "General Medicine": 19,
+    "Orthopedic": 19,
+    "Neurology": 18,
+    "Obstetrics / Gynecology": 17,
+    "Urology": 15,
+    "Gastroenterology": 13,
+    "ENT - Otolaryngology": 12,
+    "Hematology - Oncology": 9,
+    "Psychiatry / Psychology": 7,
+    "Ophthalmology": 6,
+    "Pain Management": 5,
+    "Nephrology": 5,
+    "Surgery": 2
+  },
+  "full_test_class_counts": {
+    "Cardiovascular / Pulmonary": 67,
+    "Orthopedic": 44,
+    "General Medicine": 40,
+    "Gastroenterology": 37,
+    "Obstetrics / Gynecology": 28,
+    "Urology": 26,
+    "Neurology": 25,
+    "ENT - Otolaryngology": 16,
+    "Ophthalmology": 15,
+    "Hematology - Oncology": 12,
+    "Nephrology": 10,
+    "Surgery": 10,
+    "Pain Management": 9,
+    "Psychiatry / Psychology": 8
+  }
+}

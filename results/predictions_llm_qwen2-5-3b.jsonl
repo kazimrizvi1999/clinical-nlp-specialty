@@ -1,0 +1,179 @@
+{"note_id": 0, "pred": "Gastroenterology", "input_tokens": 670, "output_tokens": 11, "seconds": 49.0}
+{"note_id": 2, "pred": "Cardiovascular / Pulmonary", "input_tokens": 415, "output_tokens": 13, "seconds": 65.8}
+{"note_id": 5, "pred": "Surgery", "input_tokens": 673, "output_tokens": 9, "seconds": 101.7}
+{"note_id": 7, "pred": "Gastroenterology", "input_tokens": 346, "output_tokens": 11, "seconds": 113.2}
+{"note_id": 8, "pred": "Ophthalmology", "input_tokens": 311, "output_tokens": 10, "seconds": 122.3}
+{"note_id": 9, "pred": "Orthopedic", "input_tokens": 441, "output_tokens": 10, "seconds": 141.8}
+{"note_id": 13, "pred": "General Medicine", "input_tokens": 816, "output_tokens": 9, "seconds": 188.1}
+{"note_id": 21, "pred": "Gastroenterology", "input_tokens": 844, "output_tokens": 11, "seconds": 237.1}
+{"note_id": 22, "pred": "Pain Management", "input_tokens": 815, "output_tokens": 10, "seconds": 278.2}
+{"note_id": 26, "pred": "Orthopedic", "input_tokens": 752, "output_tokens": 10, "seconds": 318.9}
+{"note_id": 31, "pred": "Orthopedic", "input_tokens": 653, "output_tokens": 10, "seconds": 30.2}
+{"note_id": 34, "pred": "Gastroenterology", "input_tokens": 876, "output_tokens": 11, "seconds": 76.7}
+{"note_id": 39, "pred": "Urology", "input_tokens": 877, "output_tokens": 10, "seconds": 121.3}
+{"note_id": 52, "pred": "Ophthalmology", "input_tokens": 427, "output_tokens": 10, "seconds": 138.7}
+{"note_id": 60, "pred": "Surgery", "input_tokens": 394, "output_tokens": 9, "seconds": 153.0}
+{"note_id": 61, "pred": "Psychiatry / Psychology", "input_tokens": 2662, "output_tokens": 12, "seconds": 408.8}
+{"note_id": 64, "pred": "Neurology", "input_tokens": 1022, "output_tokens": 10, "seconds": 495.1}
+{"note_id": 65, "pred": "Neurology", "input_tokens": 1507, "output_tokens": 10, "seconds": 651.2}
+{"note_id": 66, "pred": "Neurology", "input_tokens": 918, "output_tokens": 10, "seconds": 729.4}
+{"note_id": 68, "pred": "Neurology", "input_tokens": 1390, "output_tokens": 10, "seconds": 878.3}
+{"note_id": 87, "pred": "Neurology", "input_tokens": 2053, "output_tokens": 10, "seconds": 1163.2}
+{"note_id": 106, "pred": "Neurology", "input_tokens": 1344, "output_tokens": 10, "seconds": 1293.6}
+{"note_id": 107, "pred": "Neurology", "input_tokens": 765, "output_tokens": 10, "seconds": 1344.8}
+{"note_id": 113, "pred": "Neurology", "input_tokens": 662, "output_tokens": 10, "seconds": 1391.1}
+{"note_id": 119, "pred": "Neurology", "input_tokens": 753, "output_tokens": 10, "seconds": 1449.7}
+{"note_id": 120, "pred": "Orthopedic", "input_tokens": 530, "output_tokens": 10, "seconds": 1487.1}
+{"note_id": 121, "pred": "Orthopedic", "input_tokens": 706, "output_tokens": 10, "seconds": 1541.0}
+{"note_id": 123, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1481, "output_tokens": 13, "seconds": 1667.0}
+{"note_id": 124, "pred": "Gastroenterology", "input_tokens": 1056, "output_tokens": 11, "seconds": 1743.8}
+{"note_id": 128, "pred": "Urology", "input_tokens": 1353, "output_tokens": 10, "seconds": 1839.4}
+{"note_id": 134, "pred": "Pain Management", "input_tokens": 622, "output_tokens": 10, "seconds": 1871.9}
+{"note_id": 137, "pred": "Gastroenterology", "input_tokens": 1425, "output_tokens": 11, "seconds": 1979.9}
+{"note_id": 142, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1533, "output_tokens": 13, "seconds": 2112.1}
+{"note_id": 144, "pred": "Orthopedic", "input_tokens": 918, "output_tokens": 10, "seconds": 2186.9}
+{"note_id": 153, "pred": "Hematology - Oncology", "input_tokens": 626, "output_tokens": 13, "seconds": 2231.5}
+{"note_id": 154, "pred": "Surgery", "input_tokens": 1302, "output_tokens": 9, "seconds": 2346.8}
+{"note_id": 160, "pred": "General Medicine", "input_tokens": 903, "output_tokens": 9, "seconds": 2413.0}
+{"note_id": 165, "pred": "Gastroenterology", "input_tokens": 915, "output_tokens": 11, "seconds": 2490.4}
+{"note_id": 171, "pred": "Urology", "input_tokens": 694, "output_tokens": 10, "seconds": 2532.6}
+{"note_id": 174, "pred": "Ophthalmology", "input_tokens": 731, "output_tokens": 10, "seconds": 2574.0}
+{"note_id": 181, "pred": "Gastroenterology", "input_tokens": 1110, "output_tokens": 11, "seconds": 2647.4}
+{"note_id": 182, "pred": "Neurology", "input_tokens": 1106, "output_tokens": 10, "seconds": 2719.5}
+{"note_id": 186, "pred": "Orthopedic", "input_tokens": 917, "output_tokens": 10, "seconds": 2776.8}
+{"note_id": 193, "pred": "Hematology - Oncology", "input_tokens": 757, "output_tokens": 13, "seconds": 2821.6}
+{"note_id": 207, "pred": "Hematology - Oncology", "input_tokens": 1287, "output_tokens": 13, "seconds": 2909.5}
+{"note_id": 211, "pred": "Urology", "input_tokens": 569, "output_tokens": 10, "seconds": 2942.1}
+{"note_id": 213, "pred": "Orthopedic", "input_tokens": 867, "output_tokens": 10, "seconds": 3007.6}
+{"note_id": 219, "pred": "Neurology", "input_tokens": 1746, "output_tokens": 10, "seconds": 3143.7}
+{"note_id": 220, "pred": "Urology", "input_tokens": 1092, "output_tokens": 10, "seconds": 3227.7}
+{"note_id": 223, "pred": "Obstetrics / Gynecology", "input_tokens": 940, "output_tokens": 14, "seconds": 3274.3}
+{"note_id": 226, "pred": "Ophthalmology", "input_tokens": 1026, "output_tokens": 10, "seconds": 3322.4}
+{"note_id": 229, "pred": "Cardiovascular / Pulmonary", "input_tokens": 967, "output_tokens": 13, "seconds": 3369.9}
+{"note_id": 233, "pred": "Hematology - Oncology", "input_tokens": 1462, "output_tokens": 13, "seconds": 3441.3}
+{"note_id": 235, "pred": "General Medicine", "input_tokens": 1245, "output_tokens": 9, "seconds": 3500.9}
+{"note_id": 243, "pred": "Gastroenterology", "input_tokens": 1345, "output_tokens": 11, "seconds": 3572.0}
+{"note_id": 244, "pred": "Orthopedic", "input_tokens": 795, "output_tokens": 10, "seconds": 3607.1}
+{"note_id": 245, "pred": "Gastroenterology", "input_tokens": 936, "output_tokens": 11, "seconds": 3652.2}
+{"note_id": 248, "pred": "Neurology", "input_tokens": 1320, "output_tokens": 10, "seconds": 3720.5}
+{"note_id": 249, "pred": "ENT - Otolaryngology", "input_tokens": 785, "output_tokens": 14, "seconds": 3758.4}
+{"note_id": 257, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1024, "output_tokens": 13, "seconds": 3811.1}
+{"note_id": 258, "pred": "Cardiovascular / Pulmonary", "input_tokens": 511, "output_tokens": 13, "seconds": 3829.5}
+{"note_id": 273, "pred": "Psychiatry / Psychology", "input_tokens": 1723, "output_tokens": 12, "seconds": 3925.4}
+{"note_id": 274, "pred": "Psychiatry / Psychology", "input_tokens": 2055, "output_tokens": 12, "seconds": 4091.7}
+{"note_id": 278, "pred": "General Medicine", "input_tokens": 762, "output_tokens": 9, "seconds": 4138.4}
+{"note_id": 286, "pred": "Gastroenterology", "input_tokens": 1672, "output_tokens": 11, "seconds": 4259.8}
+{"note_id": 293, "pred": "Neurology", "input_tokens": 1359, "output_tokens": 10, "seconds": 4348.8}
+{"note_id": 296, "pred": "Obstetrics / Gynecology", "input_tokens": 645, "output_tokens": 14, "seconds": 4386.2}
+{"note_id": 305, "pred": "Ophthalmology", "input_tokens": 399, "output_tokens": 10, "seconds": 4408.8}
+{"note_id": 311, "pred": "Pain Management", "input_tokens": 1029, "output_tokens": 10, "seconds": 4502.5}
+{"note_id": 312, "pred": "Hematology - Oncology", "input_tokens": 978, "output_tokens": 13, "seconds": 4581.9}
+{"note_id": 322, "pred": "Surgery", "input_tokens": 408, "output_tokens": 9, "seconds": 4607.7}
+{"note_id": 324, "pred": "Hematology - Oncology", "input_tokens": 1086, "output_tokens": 13, "seconds": 4678.0}
+{"note_id": 325, "pred": "Neurology", "input_tokens": 435, "output_tokens": 10, "seconds": 4694.6}
+{"note_id": 336, "pred": "Neurology", "input_tokens": 1836, "output_tokens": 10, "seconds": 4826.9}
+{"note_id": 350, "pred": "Cardiovascular / Pulmonary", "input_tokens": 444, "output_tokens": 13, "seconds": 4849.3}
+{"note_id": 361, "pred": "Neurology", "input_tokens": 395, "output_tokens": 10, "seconds": 4866.2}
+{"note_id": 365, "pred": "Cardiovascular / Pulmonary", "input_tokens": 786, "output_tokens": 13, "seconds": 4921.4}
+{"note_id": 366, "pred": "Pain Management", "input_tokens": 449, "output_tokens": 10, "seconds": 4942.6}
+{"note_id": 367, "pred": "Cardiovascular / Pulmonary", "input_tokens": 504, "output_tokens": 13, "seconds": 4966.9}
+{"note_id": 370, "pred": "Orthopedic", "input_tokens": 443, "output_tokens": 10, "seconds": 4988.3}
+{"note_id": 371, "pred": "Cardiovascular / Pulmonary", "input_tokens": 762, "output_tokens": 13, "seconds": 5037.4}
+{"note_id": 372, "pred": "Cardiovascular / Pulmonary", "input_tokens": 698, "output_tokens": 13, "seconds": 5080.7}
+{"note_id": 375, "pred": "Obstetrics / Gynecology", "input_tokens": 540, "output_tokens": 14, "seconds": 5111.7}
+{"note_id": 377, "pred": "Pain Management", "input_tokens": 518, "output_tokens": 10, "seconds": 5138.0}
+{"note_id": 379, "pred": "Gastroenterology", "input_tokens": 480, "output_tokens": 11, "seconds": 5160.6}
+{"note_id": 381, "pred": "General Medicine", "input_tokens": 632, "output_tokens": 9, "seconds": 5196.4}
+{"note_id": 388, "pred": "Cardiovascular / Pulmonary", "input_tokens": 487, "output_tokens": 13, "seconds": 5223.9}
+{"note_id": 390, "pred": "Neurology", "input_tokens": 524, "output_tokens": 10, "seconds": 5256.6}
+{"note_id": 392, "pred": "General Medicine", "input_tokens": 548, "output_tokens": 9, "seconds": 5288.7}
+{"note_id": 395, "pred": "General Medicine", "input_tokens": 423, "output_tokens": 9, "seconds": 5308.2}
+{"note_id": 397, "pred": "Orthopedic", "input_tokens": 488, "output_tokens": 10, "seconds": 5333.7}
+{"note_id": 401, "pred": "Orthopedic", "input_tokens": 798, "output_tokens": 10, "seconds": 5395.5}
+{"note_id": 412, "pred": "Orthopedic", "input_tokens": 1727, "output_tokens": 10, "seconds": 5544.7}
+{"note_id": 414, "pred": "General Medicine", "input_tokens": 662, "output_tokens": 9, "seconds": 5579.6}
+{"note_id": 425, "pred": "Ophthalmology", "input_tokens": 787, "output_tokens": 10, "seconds": 5620.4}
+{"note_id": 427, "pred": "Neurology", "input_tokens": 789, "output_tokens": 10, "seconds": 5657.5}
+{"note_id": 428, "pred": "Orthopedic", "input_tokens": 702, "output_tokens": 10, "seconds": 5688.7}
+{"note_id": 431, "pred": "Obstetrics / Gynecology", "input_tokens": 402, "output_tokens": 14, "seconds": 5702.7}
+{"note_id": 443, "pred": "Surgery", "input_tokens": 482, "output_tokens": 9, "seconds": 5720.6}
+{"note_id": 452, "pred": "Urology", "input_tokens": 991, "output_tokens": 10, "seconds": 5773.2}
+{"note_id": 457, "pred": "Psychiatry / Psychology", "input_tokens": 1019, "output_tokens": 12, "seconds": 5830.3}
+{"note_id": 458, "pred": "Gastroenterology", "input_tokens": 989, "output_tokens": 11, "seconds": 5882.3}
+{"note_id": 478, "pred": "Surgery", "input_tokens": 731, "output_tokens": 9, "seconds": 5917.2}
+{"note_id": 480, "pred": "Urology", "input_tokens": 753, "output_tokens": 10, "seconds": 5955.2}
+{"note_id": 489, "pred": "Neurology", "input_tokens": 518, "output_tokens": 10, "seconds": 5975.4}
+{"note_id": 492, "pred": "Urology", "input_tokens": 701, "output_tokens": 10, "seconds": 6002.1}
+{"note_id": 493, "pred": "Urology", "input_tokens": 535, "output_tokens": 10, "seconds": 6020.1}
+{"note_id": 494, "pred": "Urology", "input_tokens": 890, "output_tokens": 10, "seconds": 6059.2}
+{"note_id": 505, "pred": "Neurology", "input_tokens": 4028, "output_tokens": 10, "seconds": 6344.5}
+{"note_id": 509, "pred": "Surgery", "input_tokens": 505, "output_tokens": 9, "seconds": 6362.3}
+{"note_id": 512, "pred": "General Medicine", "input_tokens": 1052, "output_tokens": 9, "seconds": 6409.1}
+{"note_id": 519, "pred": "Gastroenterology", "input_tokens": 1114, "output_tokens": 11, "seconds": 6460.4}
+{"note_id": 520, "pred": "General Medicine", "input_tokens": 1393, "output_tokens": 9, "seconds": 6526.4}
+{"note_id": 535, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1156, "output_tokens": 13, "seconds": 6577.6}
+{"note_id": 536, "pred": "Surgery", "input_tokens": 1142, "output_tokens": 9, "seconds": 6629.5}
+{"note_id": 542, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1997, "output_tokens": 13, "seconds": 6728.2}
+{"note_id": 543, "pred": "Orthopedic", "input_tokens": 1507, "output_tokens": 11, "seconds": 6800.3}
+{"note_id": 545, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1008, "output_tokens": 13, "seconds": 6841.9}
+{"note_id": 549, "pred": "Neurology", "input_tokens": 1281, "output_tokens": 10, "seconds": 6907.2}
+{"note_id": 552, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1395, "output_tokens": 13, "seconds": 6970.9}
+{"note_id": 557, "pred": "Nephrology", "input_tokens": 997, "output_tokens": 11, "seconds": 7015.1}
+{"note_id": 564, "pred": "Gastroenterology", "input_tokens": 1009, "output_tokens": 11, "seconds": 7059.2}
+{"note_id": 565, "pred": "Gastroenterology", "input_tokens": 1404, "output_tokens": 11, "seconds": 7124.5}
+{"note_id": 568, "pred": "Ophthalmology", "input_tokens": 1785, "output_tokens": 10, "seconds": 7217.6}
+{"note_id": 586, "pred": "Psychiatry / Psychology", "input_tokens": 1088, "output_tokens": 12, "seconds": 7268.6}
+{"note_id": 589, "pred": "Psychiatry / Psychology", "input_tokens": 865, "output_tokens": 12, "seconds": 7306.0}
+{"note_id": 592, "pred": "Psychiatry / Psychology", "input_tokens": 1945, "output_tokens": 12, "seconds": 7413.4}
+{"note_id": 595, "pred": "Cardiovascular / Pulmonary", "input_tokens": 619, "output_tokens": 13, "seconds": 7438.2}
+{"note_id": 598, "pred": "Cardiovascular / Pulmonary", "input_tokens": 457, "output_tokens": 13, "seconds": 7453.8}
+{"note_id": 602, "pred": "Cardiovascular / Pulmonary", "input_tokens": 2081, "output_tokens": 13, "seconds": 7567.2}
+{"note_id": 603, "pred": "Cardiovascular / Pulmonary", "input_tokens": 523, "output_tokens": 13, "seconds": 7585.5}
+{"note_id": 621, "pred": "Cardiovascular / Pulmonary", "input_tokens": 519, "output_tokens": 13, "seconds": 7603.9}
+{"note_id": 633, "pred": "Orthopedic", "input_tokens": 2881, "output_tokens": 10, "seconds": 7773.3}
+{"note_id": 636, "pred": "Hematology - Oncology", "input_tokens": 363, "output_tokens": 13, "seconds": 7784.1}
+{"note_id": 642, "pred": "Gastroenterology", "input_tokens": 322, "output_tokens": 11, "seconds": 7792.0}
+{"note_id": 649, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1566, "output_tokens": 13, "seconds": 7869.5}
+{"note_id": 674, "pred": "ENT - Otolaryngology", "input_tokens": 784, "output_tokens": 14, "seconds": 7901.8}
+{"note_id": 676, "pred": "Urology", "input_tokens": 612, "output_tokens": 10, "seconds": 7924.3}
+{"note_id": 680, "pred": "Pain Management", "input_tokens": 496, "output_tokens": 10, "seconds": 7940.7}
+{"note_id": 688, "pred": "Ophthalmology", "input_tokens": 855, "output_tokens": 10, "seconds": 7975.9}
+{"note_id": 696, "pred": "Urology", "input_tokens": 530, "output_tokens": 10, "seconds": 7995.7}
+{"note_id": 700, "pred": "Gastroenterology", "input_tokens": 464, "output_tokens": 11, "seconds": 8010.9}
+{"note_id": 707, "pred": "Orthopedic", "input_tokens": 636, "output_tokens": 10, "seconds": 8035.8}
+{"note_id": 718, "pred": "Pain Management", "input_tokens": 1035, "output_tokens": 10, "seconds": 8081.6}
+{"note_id": 720, "pred": "Cardiovascular / Pulmonary", "input_tokens": 1228, "output_tokens": 13, "seconds": 8138.2}
+{"note_id": 722, "pred": "Cardiovascular / Pulmonary", "input_tokens": 740, "output_tokens": 13, "seconds": 8169.8}
+{"note_id": 724, "pred": "Cardiovascular / Pulmonary", "input_tokens": 922, "output_tokens": 13, "seconds": 8209.1}
+{"note_id": 727, "pred": "Obstetrics / Gynecology", "input_tokens": 763, "output_tokens": 14, "seconds": 8239.8}
+{"note_id": 729, "pred": "Ophthalmology", "input_tokens": 1194, "output_tokens": 10, "seconds": 8295.1}
+{"note_id": 730, "pred": "General Medicine", "input_tokens": 742, "output_tokens": 9, "seconds": 8323.8}
+{"note_id": 733, "pred": "ENT - Otolaryngology", "input_tokens": 860, "output_tokens": 14, "seconds": 8361.0}
+{"note_id": 734, "pred": "ENT - Otolaryngology", "input_tokens": 774, "output_tokens": 14, "seconds": 8393.3}
+{"note_id": 744, "pred": "General Medicine", "input_tokens": 514, "output_tokens": 9, "seconds": 8411.3}
+{"note_id": 745, "pred": "General Medicine", "input_tokens": 1992, "output_tokens": 9, "seconds": 8517.7}
+{"note_id": 748, "pred": "Urology", "input_tokens": 1265, "output_tokens": 10, "seconds": 8579.5}
+{"note_id": 750, "pred": "Ophthalmology", "input_tokens": 562, "output_tokens": 10, "seconds": 8601.0}
+{"note_id": 752, "pred": "Orthopedic", "input_tokens": 996, "output_tokens": 10, "seconds": 8645.1}
+{"note_id": 764, "pred": "Ophthalmology", "input_tokens": 784, "output_tokens": 10, "seconds": 8677.7}
+{"note_id": 765, "pred": "General Medicine", "input_tokens": 786, "output_tokens": 9, "seconds": 8710.4}
+{"note_id": 772, "pred": "Gastroenterology", "input_tokens": 1454, "output_tokens": 11, "seconds": 8786.0}
+{"note_id": 776, "pred": "Ophthalmology", "input_tokens": 1188, "output_tokens": 10, "seconds": 8845.4}
+{"note_id": 783, "pred": "Cardiovascular / Pulmonary", "input_tokens": 757, "output_tokens": 13, "seconds": 8877.0}
+{"note_id": 794, "pred": "General Medicine", "input_tokens": 3153, "output_tokens": 9, "seconds": 9800.1}
+{"note_id": 795, "pred": "ENT - Otolaryngology", "input_tokens": 1345, "output_tokens": 14, "seconds": 9875.8}
+{"note_id": 798, "pred": "Gastroenterology", "input_tokens": 1942, "output_tokens": 11, "seconds": 9994.5}
+{"note_id": 811, "pred": "Ophthalmology", "input_tokens": 1213, "output_tokens": 10, "seconds": 10060.4}
+{"note_id": 818, "pred": "Obstetrics / Gynecology", "input_tokens": 1129, "output_tokens": 14, "seconds": 10121.4}
+{"note_id": 827, "pred": "Orthopedic", "input_tokens": 943, "output_tokens": 10, "seconds": 10169.3}
+{"note_id": 830, "pred": "Orthopedic", "input_tokens": 1330, "output_tokens": 10, "seconds": 10247.4}
+{"note_id": 833, "pred": "ENT - Otolaryngology", "input_tokens": 1595, "output_tokens": 14, "seconds": 10344.9}
+{"note_id": 841, "pred": "Orthopedic", "input_tokens": 1187, "output_tokens": 10, "seconds": 10412.8}
+{"note_id": 851, "pred": "Surgery", "input_tokens": 840, "output_tokens": 9, "seconds": 10458.1}
+{"note_id": 854, "pred": "General Medicine", "input_tokens": 1069, "output_tokens": 9, "seconds": 10518.2}
+{"note_id": 855, "pred": "Pain Management", "input_tokens": 1738, "output_tokens": 10, "seconds": 10620.5}
+{"note_id": 860, "pred": "Gastroenterology", "input_tokens": 1038, "output_tokens": 11, "seconds": 10673.6}
+{"note_id": 862, "pred": "Urology", "input_tokens": 1059, "output_tokens": 10, "seconds": 10727.5}
+{"note_id": 867, "pred": "Orthopedic", "input_tokens": 1313, "output_tokens": 10, "seconds": 10800.6}
+{"note_id": 879, "pred": "Orthopedic", "input_tokens": 898, "output_tokens": 10, "seconds": 10848.6}
+{"note_id": 881, "pred": "Orthopedic", "input_tokens": 945, "output_tokens": 10, "seconds": 10902.1}
