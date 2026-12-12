@@ -32,8 +32,8 @@ split**. The test set was scored once. All models in the table are shown for tra
 Running a 3B-parameter model on a laptop CPU (Intel i7-1355U, no GPU) took ~47 seconds per
 note, so the run was stopped after **179 of the 347 test notes**. Both models are scored on
 exactly those 179 notes. The subset covers all 14 specialties, and the SVM scores
-0.839 macro-F1 on it versus 0.857 on the full test set, so the subset is similar in difficulty to the full test set
-(see `results/comparison_qwen2-5-3b.json` for class counts). The subset isn't a random
+0.839 macro-F1 on it versus 0.857 on the full test set, so the subset is similar in
+difficulty (see `results/comparison_qwen2-5-3b.json` for class counts). The subset isn't a random
 sample: notes were processed in the split file's order, which is alphabetical by note text.
 
 **Takeaways**
@@ -42,11 +42,12 @@ sample: notes were processed in the split file's order, which is alphabetical by
   and the LLM wrong on 50 notes, the reverse on only 12. With ~1,400 labeled examples,
   a linear model trained on domain vocabulary beats a small general-purpose model that
   has never seen these labels.
-- **The LLM's errors are mostly about defining the label boundaries, not reading the note.**
-  Its top confusions are OB/GYN → Gastroenterology (9, abdominal and pelvic procedures),
-  ENT → Ophthalmology (6, head and face), and Cardiovascular → Pain Management (6).
-  It gets 0 F1 on Surgery and Pain Management, the two classes defined by convention
-  rather than anatomy. The SVM learns those conventions from data. The LLM only has a one-line definition in the prompt.
+- **Many of the LLM's errors are between neighboring specialties.** Its top confusions are
+  OB/GYN → Gastroenterology (9, abdominal and pelvic procedures), ENT → Ophthalmology
+  (6, head and face), and Cardiovascular → Pain Management (6). It gets 0 F1 on Surgery
+  and Pain Management, two classes whose boundaries in this dataset are set by convention
+  rather than anatomy. The SVM learns those conventions from labeled data. The LLM only
+  sees the label names and a short definition for a couple of them.
 - **Zero-shot still has a place.** 64% accuracy across 14 classes with no labeled data,
   and structured output (a JSON-schema `enum`) produced a valid label on 179/179 notes.
   That's a useful starting point for labeling a new dataset or bootstrapping a classifier.
@@ -67,8 +68,8 @@ The raw CSV looks like 5,000 labeled notes across 40 classes. It isn't:
 
 On the raw rows with a random split, 74% of test texts also appear in the training set,
 often with a different label. A TF-IDF + SVM gets only **19% accuracy** there, because the
-labels contradict each other. That ceiling is why many public notebooks on this dataset
-report low scores.
+labels contradict each other: no model can be right about a note that is labeled both
+"Surgery" and "Orthopedic".
 
 `src/data.py` resolves each **unique** text to one label before splitting:
 
@@ -136,7 +137,7 @@ Requires Python 3.13 and [uv](https://docs.astral.sh/uv/).
 ```bash
 uv sync
 uv run python src/data.py            # downloads MTSamples, builds the split
-uv run python src/train_sklearn.py   # classical models (~1 min on a laptop)
+uv run python src/train_sklearn.py   # classical models (a few minutes on a laptop)
 
 # Local LLM comparison: needs Ollama (https://ollama.com)
 ollama pull qwen2.5:3b
