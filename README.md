@@ -8,6 +8,18 @@ Classify a free-text medical transcription into the specialty it belongs to
 **Dataset:** [MTSamples](https://www.kaggle.com/datasets/tboyle10/medicaltranscriptions)
 (4,999 de-identified sample transcriptions, CC0 public domain).
 
+## Demo
+
+An interactive Streamlit app: pick a held-out test note or paste your own, and see the
+predicted specialty, the SVM's top 5 scores, the words that drove the prediction
+(highlighted in the note), and the zero-shot LLM's answer for comparison.
+
+```bash
+uv run streamlit run src/app.py
+```
+
+![Demo app](results/demo_screenshot.png)
+
 ## Results (held-out test set, n = 347, 14 specialties)
 
 | Model | Accuracy | Macro-F1 | Weighted-F1 | Notes |
@@ -127,6 +139,7 @@ src/train_sklearn.py   TF-IDF + NB / LogReg / SVM with GridSearchCV, evaluation,
 src/llm_zero_shot.py   zero-shot LLM classifier (local Ollama or Claude API), resumable
 src/watch_llm.py       live view of a running LLM job: prediction vs. truth, running accuracy
 src/compare.py         SVM vs. LLM on the same notes, LLM confusion matrix
+src/app.py             Streamlit demo: prediction, word-level explanation, LLM comparison
 results/               metrics JSON, classification reports, confusion matrices, predictions
 ```
 
@@ -166,5 +179,5 @@ uv run python src/llm_zero_shot.py --backend claude --model claude-opus-5-5
 ## Tech
 
 Python, pandas, scikit-learn (TfidfVectorizer, LinearSVC, LogisticRegression, ComplementNB,
-GridSearchCV, StratifiedKFold), matplotlib, Ollama (Qwen2.5-3B, structured outputs),
-Anthropic Python SDK.
+GridSearchCV, StratifiedKFold), matplotlib, Streamlit, Altair, Ollama (Qwen2.5-3B,
+structured outputs), Anthropic Python SDK.
