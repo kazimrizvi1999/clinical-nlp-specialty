@@ -179,7 +179,7 @@ with tab_demo:
             )
             .properties(height=200)
         )
-        st.altair_chart(chart, use_container_width=True)
+        st.altair_chart(chart, width="stretch")
 
         st.markdown(f"**Words pushing toward _{pred}_**")
         if words.empty:
@@ -188,7 +188,7 @@ with tab_demo:
             st.dataframe(
                 words.assign(contribution=words["contribution"].round(3)),
                 hide_index=True,
-                use_container_width=True,
+                width="stretch",
             )
 
         st.divider()
@@ -205,7 +205,10 @@ with tab_demo:
                     out = classify_ollama(LLM_MODEL, labels, text)
                 st.markdown(f"**{out['pred']}**")
         else:
-            st.caption("Not available for this note. Start Ollama to ask the local LLM live.")
+            st.caption(
+                "Live LLM answers need Ollama running on your own machine "
+                "(see the README). For held-out test notes, the saved benchmark answer is shown."
+            )
 
     with left:
         st.subheader("Note")
@@ -225,7 +228,7 @@ with tab_results:
         if not name.startswith("_")
     ]
     st.subheader("Held-out test set (n = 347)")
-    st.dataframe(pd.DataFrame(rows), hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
 
     cmp_path = RESULTS / f"comparison_{LLM_SLUG}.json"
     if cmp_path.exists():
@@ -239,7 +242,7 @@ with tab_results:
                 ]
             ),
             hide_index=True,
-            use_container_width=True,
+            width="stretch",
         )
 
     a, b = st.columns(2)

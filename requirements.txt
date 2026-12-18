@@ -1,0 +1,8 @@
+# Runtime dependencies for the Streamlit demo (used by Streamlit Community Cloud).
+# Full dev environment, including the Anthropic SDK: see pyproject.toml / uv.lock.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+matplotlib==3.11.2
+altair==6.4.0
