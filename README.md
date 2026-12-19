@@ -1,5 +1,7 @@
 # Clinical NLP: Predicting Medical Specialty from Transcription Notes
 
+![Clinical Note → Medical Specialty](results/thumbnail.png)
+
 Classify a free-text medical transcription into the specialty it belongs to
 (Cardiology, Orthopedics, Urology, ...). The project compares classical machine learning
 (TF-IDF + linear models in scikit-learn) with a zero-shot large language model
