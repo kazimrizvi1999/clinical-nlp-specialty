@@ -5,6 +5,8 @@ Classify a free-text medical transcription into the specialty it belongs to
 (TF-IDF + linear models in scikit-learn) with a zero-shot large language model
 (Qwen2.5-3B running locally through Ollama) on the same held-out test notes.
 
+**▶ Live demo: [kazim-clinical-nlp.streamlit.app](https://kazim-clinical-nlp.streamlit.app)**
+
 **Dataset:** [MTSamples](https://www.kaggle.com/datasets/tboyle10/medicaltranscriptions)
 (4,999 de-identified sample transcriptions, CC0 public domain).
 
@@ -13,6 +15,9 @@ Classify a free-text medical transcription into the specialty it belongs to
 An interactive Streamlit app: pick a held-out test note or paste your own, and see the
 predicted specialty, the SVM's top 5 scores, the words that drove the prediction
 (highlighted in the note), and the zero-shot LLM's answer for comparison.
+
+Try it online at **[kazim-clinical-nlp.streamlit.app](https://kazim-clinical-nlp.streamlit.app)**
+(free hosting, so it may need a minute to wake up), or run it locally:
 
 ```bash
 uv run streamlit run src/app.py
